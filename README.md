@@ -6,9 +6,17 @@ Repository for my LazyVim setup. Probably not very interesting for anyone else b
 
 - Fira Code nerd font: https://www.nerdfonts.com/font-downloads
   - Install all 6 variants
-- Kitty terminal: https://sw.kovidgoyal.net/kitty/
-  - Set "Fira Code" as typeface
-  - Set the font size if necessary (14 was a good size for the mac book)
+- Terminal
+  - Windows: Windows Terminal
+    - Set "Fira Code" as typeface 
+
+  - Other: Kitty terminal: https://sw.kovidgoyal.net/kitty/
+    - Set "Fira Code" as typeface
+    - Set the font size if necessary (14 was a good size for the mac book)
+
+- Ensure that C++ tools are installed
+  - Windows: C++ workload in Visual Studio
+
 - Ensure local tools are installed and in PATH:
   - ast-grep
   - curl
@@ -19,7 +27,9 @@ Repository for my LazyVim setup. Probably not very interesting for anyone else b
   - lua
   - luarocks
   - node
+  - python
   - rg
+  - tree-sitter-cli
 
 ## Installation
 
